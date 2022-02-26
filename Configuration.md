@@ -19,7 +19,10 @@ Most all of the specific aspects of this resource can be adjusted in the config.
 `Config.AlertChance = 60` This determines what percentage of a chance there is for a robbery alert to be sent. The script does a math.random action between 1 and 100 and if that random number is at or below the value set here, an alert will be sent. The higher the number you set, the more likely chance an alert will be sent. If you want an alert sent every time, set this to `100`. If `Config.Notify` is set to `false` then this number is irrelevant as it will not be used. 
 
 
+
 # LANGUAGE CONFIGURATION:
+
+### Currently, the language config options, while in the config.lua, does not work as this is a coming feature. At the moment, all the language is set manually in the server and client lua files. The server and client files should be updated to use the config language settings very soon.
 The below config options are where you can edit the text for the notifications and chat messages related to the robbery functions so you can customize it to your desire or translate the messages to other languages. You MUST retain the format shown in regards to beginning and ending with `"s` and the `.. cooldowntimer ..` and `..amount..` being outside the quotes. The config.lua has commented text that explains this in detail. 
 
 The ~r~, ~y~ etc will set colors in the messages. A list of the available colors is in the commented text in the config.lua for your convenience.
