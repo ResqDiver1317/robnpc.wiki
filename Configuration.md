@@ -25,7 +25,7 @@ Most all of the specific aspects of this resource can be adjusted in the config.
 ### Currently, the language config options, while in the config.lua, does not work as this is a coming feature. At the moment, all the language is set manually in the server and client lua files. The server and client files should be updated to use the config language settings very soon.
 The below config options are where you can edit the text for the notifications and chat messages related to the robbery functions so you can customize it to your desire or translate the messages to other languages. 
 
-The ~r~, ~y~ etc will set colors in the messages. A list of the available colors is in the commented text in the config.lua for your convenience.
+The `~r~`, `~y~` etc will set colors in the messages. A list of the available colors is in the commented text in the config.lua for your convenience.
 
 `Config.TooSoon` If using the cooldown, this is the message players will see if they attempt to commit another robbery before their cooldown has completed.
 
