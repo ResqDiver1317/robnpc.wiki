@@ -23,7 +23,7 @@ Most all of the specific aspects of this resource can be adjusted in the config.
 # LANGUAGE CONFIGURATION:
 
 ### Currently, the language config options, while in the config.lua, does not work as this is a coming feature. At the moment, all the language is set manually in the server and client lua files. The server and client files should be updated to use the config language settings very soon.
-The below config options are where you can edit the text for the notifications and chat messages related to the robbery functions so you can customize it to your desire or translate the messages to other languages. You MUST retain the format shown in regards to beginning and ending with `"s` and the `.. cooldowntimer ..` and `..amount..` being outside the quotes. The config.lua has commented text that explains this in detail. 
+The below config options are where you can edit the text for the notifications and chat messages related to the robbery functions so you can customize it to your desire or translate the messages to other languages. 
 
 The ~r~, ~y~ etc will set colors in the messages. A list of the available colors is in the commented text in the config.lua for your convenience.
 
@@ -37,13 +37,13 @@ The ~r~, ~y~ etc will set colors in the messages. A list of the available colors
 
 `Config.Started` Message shown when a robbery is successfully started.
 
-`Config.Cooldown` This message will display when a robbery is completed and will show the player how long they must wait before attempting another robbery. (You must retain the `.. cooldowntimer ..` as shown OUTSIDE the quotes for the cooldown time to be displayed in the message.
+`Config.Cooldown` This message will display when a robbery is completed and will show the player how long they must wait before attempting another robbery. 
 
 `Config.Completed` Message received when a robbery is completed.
 
 `Config.Reset` This is the message shown after the cooldown time is completed. 
 
-`Config.StealAmountTitle` and `Config.StealAmountMessage` This a 2 part message that that shows in chat telling the player how much they stole. The Title is who the message is from. (As with the cooldown, you must retain the `..amount..` outside the quotes in order for the message to display how much they stole in the message.
+`Config.StealAmountTitle` and `Config.StealAmountMessage` This a 2 part message that that shows in chat telling the player how much they stole. The Title is who the message is from. 
 
 `Config.AlertTitle` and `Config.AlertMessage` Again, 2 part message with Title being who it is from. This is the message that will be sent if the random chance for the alert is triggered. The street name(2) are handled automatically at the end of this message.
 
